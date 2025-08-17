@@ -26,12 +26,12 @@ describe('Data transformation expressions', () => {
 
 	it('$json + n8n string methods', () => {
 		wf.actions.addInitialNodeToCanvas('Schedule Trigger', { keepNdvOpen: true });
-		ndv.actions.setPinnedData([{ myStr: 'hello@n8n.io is an email' }]);
+		ndv.actions.setPinnedData([{ myStr: 'hello@a9n.my is an email' }]);
 		ndv.actions.close();
 		addEditFields();
 
 		const input = '{{$json.myStr.extractEmail() + " " + $json.myStr.isEmpty()';
-		const output = 'hello@n8n.io false';
+		const output = 'hello@a9n.my false';
 
 		ndv.getters.inlineExpressionEditorInput().clear().type(input);
 		ndv.getters.inlineExpressionEditorOutput().should('have.text', output);
@@ -58,12 +58,12 @@ describe('Data transformation expressions', () => {
 
 	it('$json + n8n numeric methods', () => {
 		wf.actions.addInitialNodeToCanvas('Schedule Trigger', { keepNdvOpen: true });
-		ndv.actions.setPinnedData([{ myStr: 'hello@n8n.io is an email' }]);
+		ndv.actions.setPinnedData([{ myStr: 'hello@a9n.my is an email' }]);
 		ndv.actions.close();
 		addEditFields();
 
 		const input = '{{$json.myStr.extractEmail() + " " + $json.myStr.isEmpty()';
-		const output = 'hello@n8n.io false';
+		const output = 'hello@a9n.my false';
 
 		ndv.getters.inlineExpressionEditorInput().clear().type(input);
 		ndv.getters.inlineExpressionEditorOutput().should('have.text', output);

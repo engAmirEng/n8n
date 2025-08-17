@@ -31,7 +31,7 @@ describe('NpsSurvey', () => {
 						enabled: true,
 						config: {
 							key: 'test',
-							url: 'https://telemetry-test.n8n.io',
+							url: 'https://telemetry-test.a9n.my',
 							proxy: 'http://localhost:5678/rest/telemetry/proxy',
 							sourceConfig: 'http://localhost:5678/rest/telemetry/rudderstack',
 						},
@@ -79,7 +79,7 @@ describe('NpsSurvey', () => {
 						enabled: true,
 						config: {
 							key: 'test',
-							url: 'https://telemetry-test.n8n.io',
+							url: 'https://telemetry-test.a9n.my',
 							proxy: 'http://localhost:5678/rest/telemetry/proxy',
 							sourceConfig: 'http://localhost:5678/rest/telemetry/rudderstack',
 						},

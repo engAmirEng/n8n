@@ -72,9 +72,9 @@ test.describe('Security Notifications', () => {
 					settings: {
 						versionNotifications: {
 							enabled: false,
-							endpoint: 'https://test.api.n8n.io/api/versions/',
+							endpoint: 'https://test.api.a9n.my/api/versions/',
 							whatsNewEnabled: false,
-							whatsNewEndpoint: 'https://test.api.n8n.io/api/whats-new',
+							whatsNewEndpoint: 'https://test.api.a9n.my/api/whats-new',
 							infoUrl: 'https://test.docs.n8n.io/hosting/installation/updating/',
 						},
 					},
@@ -108,9 +108,9 @@ test.describe('Security Notifications', () => {
 					settings: {
 						versionNotifications: {
 							enabled: true,
-							endpoint: 'https://test.api.n8n.io/api/versions/',
+							endpoint: 'https://test.api.a9n.my/api/versions/',
 							whatsNewEnabled: true,
-							whatsNewEndpoint: 'https://test.api.n8n.io/api/whats-new',
+							whatsNewEndpoint: 'https://test.api.a9n.my/api/whats-new',
 							infoUrl: 'https://test.docs.n8n.io/hosting/installation/updating/',
 						},
 					},

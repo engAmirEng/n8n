@@ -16,9 +16,9 @@ describe('Versions', () => {
 			versionCli: '1.0.0',
 			versionNotifications: {
 				enabled: true,
-				endpoint: 'https://api.n8n.io/api/versions/',
+				endpoint: 'https://api.a9n.my/api/versions/',
 				whatsNewEnabled: true,
-				whatsNewEndpoint: 'https://api.n8n.io/api/whats-new',
+				whatsNewEndpoint: 'https://api.a9n.my/api/whats-new',
 				infoUrl: 'https://docs.n8n.io/getting-started/installation/updating.html',
 			},
 		});

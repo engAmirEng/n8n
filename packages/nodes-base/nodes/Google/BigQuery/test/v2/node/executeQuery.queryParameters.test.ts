@@ -22,7 +22,7 @@ describe('Test Google BigQuery V2, executeQuery with named parameters', () => {
 						{
 							name: 'email',
 							parameterType: { type: 'STRING' },
-							parameterValue: { value: 'test@n8n.io' },
+							parameterValue: { value: 'test@a9n.my' },
 						},
 						{
 							name: 'name',

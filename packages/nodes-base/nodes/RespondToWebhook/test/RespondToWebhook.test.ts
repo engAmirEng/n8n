@@ -251,13 +251,13 @@ describe('RespondToWebhook Node', () => {
 			mockExecuteFunctions.getNodeParameter.mockImplementation((paramName) => {
 				if (paramName === 'respondWith') return 'redirect';
 				if (paramName === 'options') return {};
-				if (paramName === 'redirectURL') return 'https://n8n.io';
+				if (paramName === 'redirectURL') return 'https://a9n.my';
 			});
 			mockExecuteFunctions.sendResponse.mockReturnValue();
 
 			await expect(respondToWebhook.execute.call(mockExecuteFunctions)).resolves.not.toThrow();
 			expect(mockExecuteFunctions.sendResponse).toHaveBeenCalledWith({
-				headers: { location: 'https://n8n.io' },
+				headers: { location: 'https://a9n.my' },
 				statusCode: 307,
 			});
 		});
@@ -413,7 +413,7 @@ describe('RespondToWebhook Node', () => {
 			]);
 			mockExecuteFunctions.getNodeParameter.mockImplementation((paramName) => {
 				if (paramName === 'respondWith') return 'redirect';
-				if (paramName === 'redirectURL') return 'n8n.io';
+				if (paramName === 'redirectURL') return 'a9n.my';
 				if (paramName === 'options') return {};
 			});
 			mockExecuteFunctions.sendResponse.mockReturnValue();
@@ -441,7 +441,7 @@ describe('RespondToWebhook Node', () => {
 						json: {
 							response: {
 								headers: {
-									location: 'n8n.io',
+									location: 'a9n.my',
 								},
 								statusCode: 307,
 							},

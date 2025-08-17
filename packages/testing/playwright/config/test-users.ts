@@ -54,14 +54,14 @@ const randFirstName = (): string => getRandomName(FIRST_NAMES);
 const randLastName = (): string => getRandomName(LAST_NAMES);
 
 export const INSTANCE_OWNER_CREDENTIALS: UserCredentials = {
-	email: 'nathan@n8n.io',
+	email: 'nathan@a9n.my',
 	password: DEFAULT_USER_PASSWORD,
 	firstName: randFirstName(),
 	lastName: randLastName(),
 };
 
 export const INSTANCE_ADMIN_CREDENTIALS: UserCredentials = {
-	email: 'admin@n8n.io',
+	email: 'admin@a9n.my',
 	password: DEFAULT_USER_PASSWORD,
 	firstName: randFirstName(),
 	lastName: randLastName(),
@@ -69,7 +69,7 @@ export const INSTANCE_ADMIN_CREDENTIALS: UserCredentials = {
 
 export const INSTANCE_MEMBER_CREDENTIALS: UserCredentials[] = [
 	{
-		email: 'member@n8n.io',
+		email: 'member@a9n.my',
 		password: DEFAULT_USER_PASSWORD,
 		firstName: randFirstName(),
 		lastName: randLastName(),

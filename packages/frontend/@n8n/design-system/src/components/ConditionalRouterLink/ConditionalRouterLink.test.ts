@@ -43,7 +43,7 @@ describe('CondtionalRouterLink', () => {
 	it("renders <a> when 'href' attr is passed", () => {
 		const wrapper = render(CondtionalRouterLink, {
 			attrs: {
-				href: 'https://n8n.io',
+				href: 'https://a9n.my',
 				target: '_blank',
 			},
 			slots,

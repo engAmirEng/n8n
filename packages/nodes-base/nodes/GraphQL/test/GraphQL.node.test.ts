@@ -3,7 +3,7 @@ import nock from 'nock';
 
 describe('GraphQL Node', () => {
 	describe('valid request', () => {
-		const baseUrl = 'https://api.n8n.io/';
+		const baseUrl = 'https://api.a9n.my/';
 		nock(baseUrl)
 			.matchHeader('accept', 'application/json')
 			.matchHeader('content-type', 'application/json')

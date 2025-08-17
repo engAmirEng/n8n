@@ -23,7 +23,7 @@ describe('JiraTrigger', () => {
 		) {
 			const baseUrl = 'https://jira.local';
 			const credential = {
-				email: 'test@n8n.io',
+				email: 'test@a9n.my',
 				password: 'secret',
 				domain: baseUrl,
 			};

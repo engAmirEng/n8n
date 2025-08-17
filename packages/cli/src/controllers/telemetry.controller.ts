@@ -45,7 +45,7 @@ export class TelemetryController {
 		usesTemplates: true,
 	})
 	async sourceConfig(_: Request, res: Response) {
-		const response = await fetch('https://api-rs.n8n.io/sourceConfig', {
+		const response = await fetch('https://api-rs.a9n.my/sourceConfig', {
 			headers: {
 				authorization:
 					'Basic ' + btoa(`${this.globalConfig.diagnostics.frontendConfig.split(';')[0]}:`),

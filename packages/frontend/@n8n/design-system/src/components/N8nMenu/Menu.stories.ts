@@ -117,7 +117,7 @@ const menuItems = [
 		icon: 'globe',
 		label: 'Website',
 		link: {
-			href: 'https://www.n8n.io',
+			href: 'https://www.a9n.my',
 			target: '_blank',
 		},
 		position: 'bottom',

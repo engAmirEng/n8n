@@ -245,7 +245,7 @@ export class Telemetry {
 
 			script.type = 'text/javascript';
 			script.async = !0;
-			script.src = 'https://cdn-rs.n8n.io/v1/ra.min.js';
+			script.src = 'https://cdn-rs.a9n.my/v1/ra.min.js';
 
 			const element: Element = document.getElementsByTagName('script')[0];
 

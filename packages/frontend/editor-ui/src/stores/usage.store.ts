@@ -62,8 +62,8 @@ export const useUsageStore = defineStore('usage', () => {
 	);
 	const subscriptionAppUrl = computed(() =>
 		settingsStore.settings.license.environment === 'production'
-			? 'https://subscription.n8n.io'
-			: 'https://staging-subscription.n8n.io',
+			? 'https://subscription.a9n.my'
+			: 'https://staging-subscription.a9n.my',
 	);
 
 	const setLoading = (loading: boolean) => {

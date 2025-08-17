@@ -89,7 +89,7 @@ export const ticketDescription: INodeProperties[] = [
 		description:
 			'Email address of the customer concerned in the ticket to create. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
 		default: '',
-		placeholder: 'hello@n8n.io',
+		placeholder: 'hello@a9n.my',
 		required: true,
 		displayOptions: {
 			show: {

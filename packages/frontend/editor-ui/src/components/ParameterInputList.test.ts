@@ -119,7 +119,7 @@ describe('ParameterInputList', () => {
 		});
 		expect(getByText('Note: This is a notice with')).toBeInTheDocument();
 		expect(getByText('notice link')).toBeInTheDocument();
-		expect(getByText('notice link').getAttribute('href')).toEqual('notice.n8n.io');
+		expect(getByText('notice link').getAttribute('href')).toEqual('notice.a9n.my');
 	});
 
 	it('renders callout correctly', () => {
@@ -133,7 +133,7 @@ describe('ParameterInputList', () => {
 
 		expect(getByText('Tip: This is a callout with')).toBeInTheDocument();
 		expect(getByText('callout link')).toBeInTheDocument();
-		expect(getByText('callout link').getAttribute('href')).toEqual('callout.n8n.io');
+		expect(getByText('callout link').getAttribute('href')).toEqual('callout.a9n.my');
 		expect(getByText('and action!')).toBeInTheDocument();
 		expect(getByTestId('callout-dismiss-icon')).toBeInTheDocument();
 	});

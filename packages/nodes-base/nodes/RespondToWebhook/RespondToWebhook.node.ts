@@ -164,7 +164,7 @@ export class RespondToWebhook implements INodeType {
 					},
 				},
 				default: '',
-				placeholder: 'e.g. http://www.n8n.io',
+				placeholder: 'e.g. http://www.a9n.my',
 				description: 'The URL to redirect to',
 				validateType: 'url',
 			},

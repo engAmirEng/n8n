@@ -62,26 +62,26 @@ describe('GET /users', () => {
 
 		owner = await createUser({
 			role: 'global:owner',
-			email: 'owner@n8n.io',
+			email: 'owner@a9n.my',
 			firstName: 'OwnerFirstName',
 			lastName: 'OwnerLastName',
 		});
 		member1 = await createUser({
 			role: 'global:member',
-			email: 'member1@n8n.io',
+			email: 'member1@a9n.my',
 			firstName: 'Member1FirstName',
 			lastName: 'Member1LastName',
 			mfaEnabled: true,
 		});
 		member2 = await createUser({
 			role: 'global:member',
-			email: 'member2@n8n.io',
+			email: 'member2@a9n.my',
 			firstName: 'Member2FirstName',
 			lastName: 'Member2LastName',
 		});
 		await createUser({
 			role: 'global:admin',
-			email: 'admin@n8n.io',
+			email: 'admin@a9n.my',
 			firstName: 'AdminFirstName',
 			lastName: 'AdminLastName',
 			mfaEnabled: true,
@@ -576,7 +576,7 @@ describe('GET /users', () => {
 			beforeAll(async () => {
 				pendingUser = await createUser({
 					role: 'global:member',
-					email: 'pending@n8n.io',
+					email: 'pending@a9n.my',
 					firstName: 'PendingFirstName',
 					lastName: 'PendingLastName',
 					password: null,
@@ -724,14 +724,14 @@ describe('GET /users', () => {
 			test('should sort by firstName and lastName combined', async () => {
 				const user1 = await createUser({
 					role: 'global:member',
-					email: 'memberz1@n8n.io',
+					email: 'memberz1@a9n.my',
 					firstName: 'ZZZFirstName',
 					lastName: 'ZZZLastName',
 				});
 
 				const user2 = await createUser({
 					role: 'global:member',
-					email: 'memberz2@n8n.io',
+					email: 'memberz2@a9n.my',
 					firstName: 'ZZZFirstName',
 					lastName: 'ZZYLastName',
 				});

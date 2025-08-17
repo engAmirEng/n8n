@@ -45,7 +45,7 @@ describe('HooksService', () => {
 
 	it('hooksService.inviteUsers should call userService.inviteUsers', async () => {
 		// ARRANGE
-		const usersToInvite: Invitation[] = [{ email: 'test@n8n.io', role: 'global:member' }];
+		const usersToInvite: Invitation[] = [{ email: 'test@a9n.my', role: 'global:member' }];
 
 		// ACT
 		await hooksService.inviteUsers(mockedUser, usersToInvite);

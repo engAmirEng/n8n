@@ -1144,7 +1144,7 @@ export const companyFields: INodeProperties[] = [
 		},
 		required: true,
 		default: '',
-		description: "The company's website domain to search for, like n8n.io",
+		description: "The company's website domain to search for, like a9n.my",
 	},
 	{
 		displayName: 'Return All',

@@ -16,7 +16,7 @@ export const node: INode = {
 	position: [0, 0],
 	parameters: {
 		operation: 'font',
-		domain: 'n8n.io',
+		domain: 'a9n.my',
 	},
 };
 
@@ -34,13 +34,13 @@ describe('Brandfetch', () => {
 
 		it('should make an authenticated API request to Brandfetch', async () => {
 			const method: IHttpRequestMethods = 'GET';
-			const resource = '/brands/n8n.io';
+			const resource = '/brands/a9n.my';
 
 			await brandfetchApiRequest.call(mockThis, method, resource);
 
 			expect(mockThis.helpers.requestWithAuthentication).toHaveBeenCalledWith('brandfetchApi', {
 				method: 'GET',
-				url: 'https://api.brandfetch.io/v2/brands/n8n.io',
+				url: 'https://api.brandfetch.io/v2/brands/a9n.my',
 				json: true,
 			});
 		});

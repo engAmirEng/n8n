@@ -13,7 +13,7 @@ export const TEST_CREDENTIALS: ICredentialMap = {
 		homeProject: {
 			id: '1',
 			type: 'personal',
-			name: 'Kobi Dog <kobi@n8n.io>',
+			name: 'Kobi Dog <kobi@a9n.my>',
 			icon: null,
 			createdAt: new Date().toISOString(),
 			updatedAt: new Date().toISOString(),
@@ -78,7 +78,7 @@ export const TEST_CREDENTIALS: ICredentialMap = {
 		homeProject: {
 			id: '1',
 			type: 'personal',
-			name: 'Kobi Dog <kobi@n8n.io>',
+			name: 'Kobi Dog <kobi@a9n.my>',
 			icon: null,
 			createdAt: new Date().toISOString(),
 			updatedAt: new Date().toISOString(),

@@ -17,9 +17,9 @@ describe('Workflow templates', () => {
 		});
 	};
 
-	describe('For api.n8n.io', () => {
+	describe('For api.a9n.my', () => {
 		beforeEach(() => {
-			mockTemplateHost('https://api.n8n.io/api/');
+			mockTemplateHost('https://api.a9n.my/api/');
 		});
 
 		it('Opens website when clicking templates sidebar link', () => {
@@ -30,7 +30,7 @@ describe('Workflow templates', () => {
 				.templates()
 				.parent('a')
 				.should('have.attr', 'href')
-				.and('include', 'https://n8n.io/workflows');
+				.and('include', 'https://a9n.my/workflows');
 			// Link should contain instance address and n8n version
 			mainSidebar.getters
 				.templates()
@@ -51,7 +51,7 @@ describe('Workflow templates', () => {
 		it('Redirects to website when visiting templates page directly', () => {
 			cy.intercept(
 				{
-					hostname: 'n8n.io',
+					hostname: 'a9n.my',
 					pathname: '/workflows',
 				},
 				'Mock Template Page',

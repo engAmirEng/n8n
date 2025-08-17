@@ -36,8 +36,8 @@ describe('SettingsUsageAndPlan', () => {
 		uiStore = mockedStore(useUIStore);
 		usersStore = mockedStore(useUsersStore);
 
-		usageStore.viewPlansUrl = 'https://subscription.n8n.io';
-		usageStore.managePlanUrl = 'https://subscription.n8n.io';
+		usageStore.viewPlansUrl = 'https://subscription.a9n.my';
+		usageStore.managePlanUrl = 'https://subscription.a9n.my';
 	});
 
 	it('should not throw errors when rendering', async () => {

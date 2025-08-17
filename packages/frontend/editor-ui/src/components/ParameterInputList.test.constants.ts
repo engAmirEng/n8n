@@ -35,7 +35,7 @@ export const TEST_PARAMETERS: INodeProperties[] = [
 	},
 	{
 		displayName:
-			'Note: This is a notice with <a href="notice.n8n.io" target="_blank">notice link</a>',
+			'Note: This is a notice with <a href="notice.a9n.my" target="_blank">notice link</a>',
 		name: 'testNotice',
 		type: 'notice',
 		default: '',
@@ -45,7 +45,7 @@ export const TEST_PARAMETERS: INodeProperties[] = [
 	},
 	{
 		displayName:
-			'Tip: This is a callout with <a href="callout.n8n.io" target="_blank">callout link</a>',
+			'Tip: This is a callout with <a href="callout.a9n.my" target="_blank">callout link</a>',
 		name: 'testCallout',
 		type: 'callout',
 		default: '',

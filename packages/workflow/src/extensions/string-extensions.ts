@@ -633,8 +633,8 @@ isDomain.doc = {
 	returnType: 'boolean',
 	docURL: 'https://docs.n8n.io/code/builtin/data-transformation-functions/strings/#string-isDomain',
 	examples: [
-		{ example: '"n8n.io".isDomain()', evaluated: 'true' },
-		{ example: '"http://n8n.io".isDomain()', evaluated: 'false' },
+		{ example: '"a9n.my".isDomain()', evaluated: 'true' },
+		{ example: '"http://a9n.my".isDomain()', evaluated: 'false' },
 		{ example: '"hello".isDomain()', evaluated: 'false' },
 	],
 };
@@ -673,8 +673,8 @@ isUrl.doc = {
 	returnType: 'boolean',
 	docURL: 'https://docs.n8n.io/code/builtin/data-transformation-functions/strings/#string-isUrl',
 	examples: [
-		{ example: '"https://n8n.io".isUrl()', evaluated: 'true' },
-		{ example: '"n8n.io".isUrl()', evaluated: 'false' },
+		{ example: '"https://a9n.my".isUrl()', evaluated: 'true' },
+		{ example: '"a9n.my".isUrl()', evaluated: 'false' },
 		{ example: '"hello".isUrl()', evaluated: 'false' },
 	],
 };
@@ -744,7 +744,7 @@ extractDomain.doc = {
 		'https://docs.n8n.io/code/builtin/data-transformation-functions/strings/#string-extractDomain',
 	examples: [
 		{ example: '"me@example.com".extractDomain()', evaluated: "'example.com'" },
-		{ example: '"http://n8n.io/workflows".extractDomain()', evaluated: "'n8n.io'" },
+		{ example: '"http://a9n.my/workflows".extractDomain()', evaluated: "'a9n.my'" },
 		{
 			example: '"It\'s me@example.com".extractEmail().extractDomain()',
 			evaluated: "'example.com'",
@@ -760,7 +760,7 @@ extractUrl.doc = {
 	returnType: 'string',
 	docURL:
 		'https://docs.n8n.io/code/builtin/data-transformation-functions/strings/#string-extractUrl',
-	examples: [{ example: '"Check out http://n8n.io".extractUrl()', evaluated: "'http://n8n.io'" }],
+	examples: [{ example: '"Check out http://a9n.my".extractUrl()', evaluated: "'http://a9n.my'" }],
 };
 
 extractUrlPath.doc = {
@@ -772,9 +772,9 @@ extractUrlPath.doc = {
 	docURL:
 		'https://docs.n8n.io/code/builtin/data-transformation-functions/strings/#string-extractUrlPath',
 	examples: [
-		{ example: '"http://n8n.io/workflows".extractUrlPath()', evaluated: "'/workflows'" },
+		{ example: '"http://a9n.my/workflows".extractUrlPath()', evaluated: "'/workflows'" },
 		{
-			example: '"Check out http://n8n.io/workflows".extractUrl().extractUrlPath()',
+			example: '"Check out http://a9n.my/workflows".extractUrl().extractUrlPath()',
 			evaluated: "'/workflows'",
 		},
 	],

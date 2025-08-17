@@ -23,19 +23,19 @@ export const Member = Template.bind({});
 Member.args = {
 	firstName: 'Oscar',
 	lastName: 'Wilde',
-	email: 'test@n8n.io',
+	email: 'test@a9n.my',
 };
 
 export const Current = Template.bind({});
 Current.args = {
 	firstName: 'Ham',
 	lastName: 'Sam',
-	email: 'test@n8n.io',
+	email: 'test@a9n.my',
 	isCurrentUser: true,
 };
 
 export const Invited = Template.bind({});
 Invited.args = {
-	email: 'test@n8n.io',
+	email: 'test@a9n.my',
 	isPendingUser: true,
 };

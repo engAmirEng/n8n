@@ -638,19 +638,19 @@ describe('Resolution-based completions', () => {
 			);
 		});
 
-		test('should recommend extractEmail() for: {{ "string with test@n8n.io in it".| }}', () => {
+		test('should recommend extractEmail() for: {{ "string with test@a9n.my in it".| }}', () => {
 			vi.spyOn(workflowHelpers, 'resolveParameter').mockReturnValueOnce(
-				'string with test@n8n.io in it',
+				'string with test@a9n.my in it',
 			);
-			const options = completions('{{ "string with test@n8n.io in it".| }}');
+			const options = completions('{{ "string with test@a9n.my in it".| }}');
 			expect(options?.[0]).toEqual(
 				expect.objectContaining({ label: 'extractEmail()', section: RECOMMENDED_SECTION }),
 			);
 		});
 
-		test('should recommend extractDomain(), isEmail() for: {{ "test@n8n.io".| }}', () => {
-			vi.spyOn(workflowHelpers, 'resolveParameter').mockReturnValueOnce('test@n8n.io');
-			const options = completions('{{ "test@n8n.io".| }}');
+		test('should recommend extractDomain(), isEmail() for: {{ "test@a9n.my".| }}', () => {
+			vi.spyOn(workflowHelpers, 'resolveParameter').mockReturnValueOnce('test@a9n.my');
+			const options = completions('{{ "test@a9n.my".| }}');
 			expect(options?.[0]).toEqual(
 				expect.objectContaining({ label: 'extractDomain()', section: RECOMMENDED_SECTION }),
 			);
@@ -659,9 +659,9 @@ describe('Resolution-based completions', () => {
 			);
 		});
 
-		test('should recommend extractDomain(), extractUrlPath() for: {{ "https://n8n.io/pricing".| }}', () => {
-			vi.spyOn(workflowHelpers, 'resolveParameter').mockReturnValueOnce('https://n8n.io/pricing');
-			const options = completions('{{ "https://n8n.io/pricing".| }}');
+		test('should recommend extractDomain(), extractUrlPath() for: {{ "https://a9n.my/pricing".| }}', () => {
+			vi.spyOn(workflowHelpers, 'resolveParameter').mockReturnValueOnce('https://a9n.my/pricing');
+			const options = completions('{{ "https://a9n.my/pricing".| }}');
 			expect(options?.[0]).toEqual(
 				expect.objectContaining({ label: 'extractDomain()', section: RECOMMENDED_SECTION }),
 			);

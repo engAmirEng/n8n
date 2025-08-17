@@ -98,7 +98,7 @@ export const certificateRequestFields: INodeProperties[] = [
 			},
 		},
 		type: 'string',
-		default: 'n8n.io',
+		default: 'a9n.my',
 		description: 'The Common Name field for the certificate Subject (CN)',
 	},
 	// Optional...
@@ -257,7 +257,7 @@ export const certificateRequestFields: INodeProperties[] = [
 								displayName: 'Name',
 								name: 'name',
 								type: 'string',
-								default: 'community.n8n.io',
+								default: 'community.a9n.my',
 								description:
 									'The SAN friendly name that corresponds to the Type or TypeName parameter. For example, if a TypeName is IPAddress, the Name value is a valid IP address.',
 							},

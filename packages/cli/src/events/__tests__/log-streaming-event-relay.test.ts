@@ -24,7 +24,7 @@ describe('LogStreamingEventRelay', () => {
 			const event: RelayEventMap['workflow-created'] = {
 				user: {
 					id: '123',
-					email: 'john@n8n.io',
+					email: 'john@a9n.my',
 					firstName: 'John',
 					lastName: 'Doe',
 					role: 'owner',
@@ -44,7 +44,7 @@ describe('LogStreamingEventRelay', () => {
 				eventName: 'n8n.audit.workflow.created',
 				payload: {
 					userId: '123',
-					_email: 'john@n8n.io',
+					_email: 'john@a9n.my',
 					_firstName: 'John',
 					_lastName: 'Doe',
 					globalRole: 'owner',
@@ -58,7 +58,7 @@ describe('LogStreamingEventRelay', () => {
 			const event: RelayEventMap['workflow-archived'] = {
 				user: {
 					id: '456',
-					email: 'jane@n8n.io',
+					email: 'jane@a9n.my',
 					firstName: 'Jane',
 					lastName: 'Smith',
 					role: 'user',
@@ -73,7 +73,7 @@ describe('LogStreamingEventRelay', () => {
 				eventName: 'n8n.audit.workflow.archived',
 				payload: {
 					userId: '456',
-					_email: 'jane@n8n.io',
+					_email: 'jane@a9n.my',
 					_firstName: 'Jane',
 					_lastName: 'Smith',
 					globalRole: 'user',
@@ -86,7 +86,7 @@ describe('LogStreamingEventRelay', () => {
 			const event: RelayEventMap['workflow-unarchived'] = {
 				user: {
 					id: '456',
-					email: 'jane@n8n.io',
+					email: 'jane@a9n.my',
 					firstName: 'Jane',
 					lastName: 'Smith',
 					role: 'user',
@@ -101,7 +101,7 @@ describe('LogStreamingEventRelay', () => {
 				eventName: 'n8n.audit.workflow.unarchived',
 				payload: {
 					userId: '456',
-					_email: 'jane@n8n.io',
+					_email: 'jane@a9n.my',
 					_firstName: 'Jane',
 					_lastName: 'Smith',
 					globalRole: 'user',
@@ -114,7 +114,7 @@ describe('LogStreamingEventRelay', () => {
 			const event: RelayEventMap['workflow-deleted'] = {
 				user: {
 					id: '456',
-					email: 'jane@n8n.io',
+					email: 'jane@a9n.my',
 					firstName: 'Jane',
 					lastName: 'Smith',
 					role: 'user',
@@ -129,7 +129,7 @@ describe('LogStreamingEventRelay', () => {
 				eventName: 'n8n.audit.workflow.deleted',
 				payload: {
 					userId: '456',
-					_email: 'jane@n8n.io',
+					_email: 'jane@a9n.my',
 					_firstName: 'Jane',
 					_lastName: 'Smith',
 					globalRole: 'user',
@@ -142,7 +142,7 @@ describe('LogStreamingEventRelay', () => {
 			const event: RelayEventMap['workflow-saved'] = {
 				user: {
 					id: '789',
-					email: 'alex@n8n.io',
+					email: 'alex@a9n.my',
 					firstName: 'Alex',
 					lastName: 'Johnson',
 					role: 'editor',
@@ -157,7 +157,7 @@ describe('LogStreamingEventRelay', () => {
 				eventName: 'n8n.audit.workflow.updated',
 				payload: {
 					userId: '789',
-					_email: 'alex@n8n.io',
+					_email: 'alex@a9n.my',
 					_firstName: 'Alex',
 					_lastName: 'Johnson',
 					globalRole: 'editor',
@@ -371,7 +371,7 @@ describe('LogStreamingEventRelay', () => {
 			const event: RelayEventMap['user-deleted'] = {
 				user: {
 					id: '123',
-					email: 'john@n8n.io',
+					email: 'john@a9n.my',
 					firstName: 'John',
 					lastName: 'Doe',
 					role: 'some-role',
@@ -389,7 +389,7 @@ describe('LogStreamingEventRelay', () => {
 				eventName: 'n8n.audit.user.deleted',
 				payload: {
 					userId: '123',
-					_email: 'john@n8n.io',
+					_email: 'john@a9n.my',
 					_firstName: 'John',
 					_lastName: 'Doe',
 					globalRole: 'some-role',
@@ -539,14 +539,14 @@ describe('LogStreamingEventRelay', () => {
 			const event: RelayEventMap['user-invite-email-click'] = {
 				inviter: {
 					id: '123',
-					email: 'john@n8n.io',
+					email: 'john@a9n.my',
 					firstName: 'John',
 					lastName: 'Doe',
 					role: 'some-role',
 				},
 				invitee: {
 					id: '456',
-					email: 'jane@n8n.io',
+					email: 'jane@a9n.my',
 					firstName: 'Jane',
 					lastName: 'Doe',
 					role: 'some-other-role',
@@ -560,14 +560,14 @@ describe('LogStreamingEventRelay', () => {
 				payload: {
 					inviter: {
 						userId: '123',
-						_email: 'john@n8n.io',
+						_email: 'john@a9n.my',
 						_firstName: 'John',
 						_lastName: 'Doe',
 						globalRole: 'some-role',
 					},
 					invitee: {
 						userId: '456',
-						_email: 'jane@n8n.io',
+						_email: 'jane@a9n.my',
 						_firstName: 'Jane',
 						_lastName: 'Doe',
 						globalRole: 'some-other-role',

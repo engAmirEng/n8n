@@ -154,13 +154,13 @@ describe('GlobalConfig', () => {
 		},
 		templates: {
 			enabled: true,
-			host: 'https://api.n8n.io/api/',
+			host: 'https://api.a9n.my/api/',
 		},
 		versionNotifications: {
 			enabled: true,
-			endpoint: 'https://api.n8n.io/api/versions/',
+			endpoint: 'https://api.a9n.my/api/versions/',
 			whatsNewEnabled: true,
-			whatsNewEndpoint: 'https://api.n8n.io/api/whats-new',
+			whatsNewEndpoint: 'https://api.a9n.my/api/whats-new',
 			infoUrl: 'https://docs.n8n.io/hosting/installation/updating/',
 		},
 		workflows: {
@@ -286,7 +286,7 @@ describe('GlobalConfig', () => {
 			gracefulShutdownTimeout: 30,
 		},
 		license: {
-			serverUrl: 'https://license.n8n.io/v1',
+			serverUrl: 'https://license.a9n.my/v1',
 			autoRenewalEnabled: true,
 			detachFloatingOnShutdown: true,
 			activationKey: '',
@@ -317,11 +317,11 @@ describe('GlobalConfig', () => {
 		},
 		diagnostics: {
 			enabled: true,
-			frontendConfig: '1zPn9bgWPzlQc0p8Gj1uiK6DOTn;https://telemetry.n8n.io',
-			backendConfig: '1zPn7YoGC3ZXE9zLeTKLuQCB4F6;https://telemetry.n8n.io',
+			frontendConfig: '1zPn9bgWPzlQc0p8Gj1uiK6DOTn;https://telemetry.a9n.my',
+			backendConfig: '1zPn7YoGC3ZXE9zLeTKLuQCB4F6;https://telemetry.a9n.my',
 			posthogConfig: {
 				apiKey: 'phc_4URIAm1uYfJO7j8kWSe0J8lc8IqnstRLS7Jx8NcakHo',
-				apiHost: 'https://ph.n8n.io',
+				apiHost: 'https://ph.a9n.my',
 			},
 		},
 		aiAssistant: {

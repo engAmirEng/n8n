@@ -28,7 +28,7 @@ export default class RunCommand extends Command {
 		}),
 		n8nUserEmail: Flags.string({
 			description: 'The email address of the n8n user',
-			default: 'benchmark-user@n8n.io',
+			default: 'benchmark-user@a9n.my',
 			env: 'N8N_USER_EMAIL',
 		}),
 		k6ExecutablePath: Flags.string({

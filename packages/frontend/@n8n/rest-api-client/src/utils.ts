@@ -98,7 +98,7 @@ export async function request(config: {
 	}
 	if (
 		import.meta.env.NODE_ENV !== 'production' &&
-		!baseURL.includes('api.n8n.io') &&
+		!baseURL.includes('api.a9n.my') &&
 		!baseURL.includes('n8n.cloud')
 	) {
 		options.withCredentials = options.withCredentials ?? true;

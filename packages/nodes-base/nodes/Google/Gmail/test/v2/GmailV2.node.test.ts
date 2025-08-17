@@ -85,7 +85,7 @@ describe('Test Gmail Node v2', () => {
 			gmailNock.get('/v1/users/me/labels').reply(200, {
 				labels,
 			});
-			gmailNock.get('/v1/users/me/profile').times(2).reply(200, { emailAddress: 'test@n8n.io' });
+			gmailNock.get('/v1/users/me/profile').times(2).reply(200, { emailAddress: 'test@a9n.my' });
 			gmailNock
 				.post('/v1/users/me/messages/send')
 				.query({ format: 'metadata' })
@@ -309,7 +309,7 @@ describe('Test Gmail Node v2', () => {
 					format: 'metadata',
 				})
 				.reply(200, messages[0]);
-			gmailNock.get('/v1/users/me/profile').reply(200, { emailAddress: 'test@n8n.io' });
+			gmailNock.get('/v1/users/me/profile').reply(200, { emailAddress: 'test@a9n.my' });
 			gmailNock
 				.post('/v1/users/me/messages/send')
 				.query({ userId: 'me', uploadType: 'media', format: 'metadata' })
@@ -375,8 +375,8 @@ describe('Test Gmail Node v2', () => {
 					helpers: mock<ILoadOptionsFunctions['helpers']>({
 						requestWithAuthentication: jest.fn(async () => ({
 							sendAs: [
-								{ isDefault: false, sendAsEmail: 'alias1@n8n.io' },
-								{ isDefault: true, sendAsEmail: 'alias2@n8n.io' },
+								{ isDefault: false, sendAsEmail: 'alias1@a9n.my' },
+								{ isDefault: true, sendAsEmail: 'alias2@a9n.my' },
 							],
 						})),
 					}),
@@ -384,12 +384,12 @@ describe('Test Gmail Node v2', () => {
 
 				expect(await getGmailAliases.call(loadOptionsFunctions)).toEqual([
 					{
-						name: 'alias1@n8n.io',
-						value: 'alias1@n8n.io',
+						name: 'alias1@a9n.my',
+						value: 'alias1@a9n.my',
 					},
 					{
-						name: 'alias2@n8n.io (Default)',
-						value: 'alias2@n8n.io',
+						name: 'alias2@a9n.my (Default)',
+						value: 'alias2@a9n.my',
 					},
 				]);
 			});

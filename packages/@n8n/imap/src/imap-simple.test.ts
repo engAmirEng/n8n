@@ -92,11 +92,11 @@ describe('ImapSimple', () => {
 			);
 			mockImap.fetch = vi.fn(() => fetchEmitter);
 
-			const searchPromise = imapSimple.search(['UNSEEN', ['FROM', 'test@n8n.io']], {
+			const searchPromise = imapSimple.search(['UNSEEN', ['FROM', 'test@a9n.my']], {
 				bodies: ['BODY'],
 			});
 			expect(mockImap.search).toHaveBeenCalledWith(
-				['UNSEEN', ['FROM', 'test@n8n.io']],
+				['UNSEEN', ['FROM', 'test@a9n.my']],
 				expect.any(Function),
 			);
 

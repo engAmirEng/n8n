@@ -72,7 +72,7 @@ describe('SettingsApiView', () => {
 				'To prevent abuse, we limit API access to your workspace during your trial. If this is hindering your evaluation of n8n, please contact',
 			),
 		).toBeInTheDocument();
-		expect(screen.getByText('support@n8n.io')).toBeInTheDocument();
+		expect(screen.getByText('support@a9n.my')).toBeInTheDocument();
 
 		expect(screen.getByText('Upgrade plan')).toBeInTheDocument();
 	});

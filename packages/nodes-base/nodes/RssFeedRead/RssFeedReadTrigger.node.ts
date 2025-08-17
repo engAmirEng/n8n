@@ -36,7 +36,7 @@ export class RssFeedReadTrigger implements INodeType {
 				displayName: 'Feed URL',
 				name: 'feedUrl',
 				type: 'string',
-				default: 'https://blog.n8n.io/rss/',
+				default: 'https://blog.a9n.my/rss/',
 				required: true,
 				description: 'URL of the RSS feed to poll',
 			},

@@ -22,5 +22,5 @@ export const mockProject = (): Project =>
 	Object.assign(new Project(), {
 		id: uniqueId(),
 		type: 'personal',
-		name: 'Nathan Fillion <nathan.fillion@n8n.io>',
+		name: 'Nathan Fillion <nathan.fillion@a9n.my>',
 	});

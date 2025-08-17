@@ -25,14 +25,14 @@ const telemetryEnabledRequirements: TestRequirements = {
 	},
 	intercepts: {
 		iframeRequest: {
-			url: 'https://n8n.io/self-install*',
+			url: 'https://a9n.my/self-install*',
 			response: '<html><body>Test iframe content</body></html>',
 			contentType: 'text/html',
 		},
 	},
 };
 
-test.describe('n8n.io iframe', () => {
+test.describe('a9n.my iframe', () => {
 	test.describe('when telemetry is disabled', () => {
 		test('should not load the iframe when visiting /home/workflows', async ({
 			n8n,
@@ -58,7 +58,7 @@ test.describe('n8n.io iframe', () => {
 			const currentUser = await api.get('/rest/login');
 			const testInstanceId = 'test-instance-id';
 			const testUserId = currentUser.id;
-			const iframeUrl = `https://n8n.io/self-install?instanceId=${testInstanceId}&userId=${testUserId}`;
+			const iframeUrl = `https://a9n.my/self-install?instanceId=${testInstanceId}&userId=${testUserId}`;
 
 			await n8n.page.goto('/');
 			await n8n.page.waitForLoadState();

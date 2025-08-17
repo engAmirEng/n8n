@@ -94,7 +94,7 @@ describe('isCommunityPackageName', () => {
 		expect(isCommunityPackageName('@user/n8n-nodes-with_underscore')).toBe(true);
 		expect(isCommunityPackageName('@user_name/n8n-nodes-example')).toBe(true);
 		expect(isCommunityPackageName('@n8n-io/n8n-nodes-test')).toBe(true);
-		expect(isCommunityPackageName('@n8n.io/n8n-nodes-test')).toBe(true);
+		expect(isCommunityPackageName('@a9n.my/n8n-nodes-test')).toBe(true);
 	});
 
 	it('should handle mixed cases', () => {

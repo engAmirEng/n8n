@@ -29,9 +29,9 @@ vi.mock('./users.store');
 
 const settings: IVersionNotificationSettings = {
 	enabled: true,
-	endpoint: 'https://test.api.n8n.io/api/versions/',
+	endpoint: 'https://test.api.a9n.my/api/versions/',
 	whatsNewEnabled: true,
-	whatsNewEndpoint: 'https://test.api.n8n.io/api/whats-new',
+	whatsNewEndpoint: 'https://test.api.a9n.my/api/whats-new',
 	infoUrl: 'https://test.docs.n8n.io/hosting/installation/updating/',
 };
 
@@ -213,9 +213,9 @@ describe('versions.store', () => {
 			const versionsStore = useVersionsStore();
 			versionsStore.initialize({
 				enabled: true,
-				endpoint: 'https://api.n8n.io/api/versions/',
+				endpoint: 'https://api.a9n.my/api/versions/',
 				whatsNewEnabled: true,
-				whatsNewEndpoint: 'https://api.n8n.io/api/whats-new',
+				whatsNewEndpoint: 'https://api.a9n.my/api/whats-new',
 				infoUrl: 'https://docs.n8n.io/hosting/installation/updating/',
 			});
 
@@ -237,9 +237,9 @@ describe('versions.store', () => {
 			const versionsStore = useVersionsStore();
 			versionsStore.initialize({
 				enabled: true,
-				endpoint: 'https://api.n8n.io/api/versions/',
+				endpoint: 'https://api.a9n.my/api/versions/',
 				whatsNewEnabled: true,
-				whatsNewEndpoint: 'https://api.n8n.io/api/whats-new',
+				whatsNewEndpoint: 'https://api.a9n.my/api/whats-new',
 				infoUrl: 'https://docs.n8n.io/hosting/installation/updating/',
 			});
 

@@ -1,13 +1,13 @@
 import { errorToast, successToast } from '../pages/notifications';
 
 const INVALID_NAMES = [
-	'https://n8n.io',
-	'http://n8n.io',
-	'www.n8n.io',
-	'n8n.io',
+	'https://a9n.my',
+	'http://a9n.my',
+	'www.a9n.my',
+	'a9n.my',
 	'n8n.бг',
-	'n8n.io/home',
-	'n8n.io/home?send=true',
+	'a9n.my/home',
+	'a9n.my/home?send=true',
 	'<a href="#">Jack</a>',
 	'<script>alert("Hello")</script>',
 ];

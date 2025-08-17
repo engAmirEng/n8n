@@ -508,17 +508,17 @@ describe('WorkflowDataProxy', () => {
 
 		test('Retrieves values for first item', () => {
 			expect(getFromAIProxy().$fromAI('full_name')).toEqual('Mr. Input 1');
-			expect(getFromAIProxy().$fromAI('email')).toEqual('input1@n8n.io');
+			expect(getFromAIProxy().$fromAI('email')).toEqual('input1@a9n.my');
 		});
 
 		test('Retrieves values for second item', () => {
 			expect(getFromAIProxy(1).$fromAI('full_name')).toEqual('Mr. Input 2');
-			expect(getFromAIProxy(1).$fromAI('email')).toEqual('input2@n8n.io');
+			expect(getFromAIProxy(1).$fromAI('email')).toEqual('input2@a9n.my');
 		});
 
 		test('Case variants: $fromAi and $fromai', () => {
 			expect(getFromAIProxy().$fromAi('full_name')).toEqual('Mr. Input 1');
-			expect(getFromAIProxy().$fromai('email')).toEqual('input1@n8n.io');
+			expect(getFromAIProxy().$fromai('email')).toEqual('input1@a9n.my');
 		});
 
 		test('Returns default value when key not found', () => {

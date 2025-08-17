@@ -103,7 +103,7 @@ export const scanFields: INodeProperties[] = [
 				description:
 					'Query using the <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-dsl-query-string-query">Elastic Search Query String syntax</a>. See <a href="https://urlscan.io/docs/search/">supported fields</a> in the documentation.',
 				default: '',
-				placeholder: 'domain:n8n.io',
+				placeholder: 'domain:a9n.my',
 			},
 		],
 	},
@@ -116,7 +116,7 @@ export const scanFields: INodeProperties[] = [
 		name: 'url',
 		type: 'string',
 		default: '',
-		placeholder: 'https://n8n.io',
+		placeholder: 'https://a9n.my',
 		description: 'URL to scan',
 		displayOptions: {
 			show: {
@@ -158,7 +158,7 @@ export const scanFields: INodeProperties[] = [
 				name: 'referer',
 				description: 'HTTP referer to set for this scan',
 				type: 'string',
-				placeholder: 'https://n8n.io',
+				placeholder: 'https://a9n.my',
 				default: '',
 			},
 			{

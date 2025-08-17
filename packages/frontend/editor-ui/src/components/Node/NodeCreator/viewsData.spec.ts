@@ -75,7 +75,7 @@ describe('viewsData', () => {
 			() => new URLSearchParams({ test: 'value' }),
 		);
 		vi.spyOn(templatesStore, 'constructTemplateRepositoryURL').mockImplementation(
-			(params) => `template-repository-url.n8n.io?${params.toString()}`,
+			(params) => `template-repository-url.a9n.my?${params.toString()}`,
 		);
 		getNodeType.mockImplementation((nodeName: string) => {
 			if (nodeName === AI_TRANSFORM_NODE_TYPE) {

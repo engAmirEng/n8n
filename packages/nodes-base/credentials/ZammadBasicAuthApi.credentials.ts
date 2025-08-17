@@ -21,7 +21,7 @@ export class ZammadBasicAuthApi implements ICredentialType {
 			name: 'username',
 			type: 'string',
 			default: '',
-			placeholder: 'helpdesk@n8n.io',
+			placeholder: 'helpdesk@a9n.my',
 			required: true,
 		},
 		{

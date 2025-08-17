@@ -80,7 +80,7 @@ describe('useCalloutHelpers()', () => {
 	describe('openSampleWorkflowTemplate()', () => {
 		it('opens the RAG starter template from NDV successfully', () => {
 			vi.spyOn(window, 'open').mockImplementation(() => null);
-			mocks.resolve.mockReturnValue({ href: 'n8n.io' });
+			mocks.resolve.mockReturnValue({ href: 'a9n.my' });
 
 			const { openSampleWorkflowTemplate } = useCalloutHelpers();
 			const nodeType = 'testNode';
@@ -92,7 +92,7 @@ describe('useCalloutHelpers()', () => {
 				},
 			});
 
-			expect(window.open).toHaveBeenCalledWith('n8n.io', '_blank');
+			expect(window.open).toHaveBeenCalledWith('a9n.my', '_blank');
 			expect(mocks.track).toHaveBeenCalledWith('User clicked on RAG callout', {
 				node_type: nodeType,
 			});
@@ -100,7 +100,7 @@ describe('useCalloutHelpers()', () => {
 
 		it('opens the RAG starter template from node creator successfully', () => {
 			vi.spyOn(window, 'open').mockImplementation(() => null);
-			mocks.resolve.mockReturnValue({ href: 'n8n.io' });
+			mocks.resolve.mockReturnValue({ href: 'a9n.my' });
 
 			const { openSampleWorkflowTemplate } = useCalloutHelpers();
 
@@ -111,7 +111,7 @@ describe('useCalloutHelpers()', () => {
 				},
 			});
 
-			expect(window.open).toHaveBeenCalledWith('n8n.io', '_blank');
+			expect(window.open).toHaveBeenCalledWith('a9n.my', '_blank');
 			expect(mocks.track).toHaveBeenCalledWith('User clicked on RAG callout', {
 				node_type: null,
 			});
@@ -119,7 +119,7 @@ describe('useCalloutHelpers()', () => {
 
 		it('opens easy AI starter successfully', () => {
 			vi.spyOn(window, 'open').mockImplementation(() => null);
-			mocks.resolve.mockReturnValue({ href: 'n8n.io' });
+			mocks.resolve.mockReturnValue({ href: 'a9n.my' });
 
 			const { openSampleWorkflowTemplate } = useCalloutHelpers();
 
@@ -130,7 +130,7 @@ describe('useCalloutHelpers()', () => {
 				},
 			});
 
-			expect(window.open).toHaveBeenCalledWith('n8n.io', '_blank');
+			expect(window.open).toHaveBeenCalledWith('a9n.my', '_blank');
 			expect(mocks.track).not.toHaveBeenCalled();
 		});
 
@@ -138,7 +138,7 @@ describe('useCalloutHelpers()', () => {
 			'opens pre-built agent template %s from NDV successfully',
 			(templateId) => {
 				vi.spyOn(window, 'open').mockImplementation(() => null);
-				mocks.resolve.mockReturnValue({ href: 'n8n.io' });
+				mocks.resolve.mockReturnValue({ href: 'a9n.my' });
 
 				const { openSampleWorkflowTemplate } = useCalloutHelpers();
 				const nodeType = 'testNode';
@@ -150,7 +150,7 @@ describe('useCalloutHelpers()', () => {
 					},
 				});
 
-				expect(window.open).toHaveBeenCalledWith('n8n.io', '_blank');
+				expect(window.open).toHaveBeenCalledWith('a9n.my', '_blank');
 				expect(mocks.track).toHaveBeenCalledWith('User inserted pre-built Agent', {
 					source: 'ndv',
 					template: templateId,
@@ -164,7 +164,7 @@ describe('useCalloutHelpers()', () => {
 			'opens pre-built agent template %s from node creator successfully',
 			(templateId) => {
 				vi.spyOn(window, 'open').mockImplementation(() => null);
-				mocks.resolve.mockReturnValue({ href: 'n8n.io' });
+				mocks.resolve.mockReturnValue({ href: 'a9n.my' });
 
 				const { openSampleWorkflowTemplate } = useCalloutHelpers();
 				const section = 'Test Section';
@@ -176,7 +176,7 @@ describe('useCalloutHelpers()', () => {
 					},
 				});
 
-				expect(window.open).toHaveBeenCalledWith('n8n.io', '_blank');
+				expect(window.open).toHaveBeenCalledWith('a9n.my', '_blank');
 				expect(mocks.track).toHaveBeenCalledWith('User inserted pre-built Agent', {
 					source: 'nodeCreator',
 					template: templateId,
@@ -190,7 +190,7 @@ describe('useCalloutHelpers()', () => {
 	describe('openPreBuiltAgentsCollection', () => {
 		it('opens pre-built agents collection successfully', async () => {
 			vi.spyOn(window, 'open').mockImplementation(() => null);
-			mocks.resolve.mockReturnValue({ href: 'n8n.io' });
+			mocks.resolve.mockReturnValue({ href: 'a9n.my' });
 
 			const { openPreBuiltAgentsCollection } = useCalloutHelpers();
 

@@ -17,7 +17,7 @@ const initialState = {
 		settings: {
 			templates: {
 				enabled: true,
-				host: 'https://api.n8n.io/api/',
+				host: 'https://api.a9n.my/api/',
 			},
 			license: {
 				environment: 'development',

@@ -119,7 +119,7 @@ export const EXPRESSIONS_DOCS_URL = `https://${DOCS_DOMAIN}/code-examples/expres
 export const EVALUATIONS_DOCS_URL = `https://${DOCS_DOMAIN}/advanced-ai/evaluations/overview/`;
 export const ERROR_WORKFLOW_DOCS_URL = `https://${DOCS_DOMAIN}/flow-logic/error-handling/#create-and-set-an-error-workflow`;
 export const TIME_SAVED_DOCS_URL = `https://${DOCS_DOMAIN}/insights/#setting-the-time-saved-by-a-workflow`;
-export const N8N_PRICING_PAGE_URL = 'https://n8n.io/pricing';
+export const N8N_PRICING_PAGE_URL = 'https://a9n.my/pricing';
 export const N8N_MAIN_GITHUB_REPO_URL = 'https://github.com/n8n-io/n8n';
 
 export const NODE_MIN_INPUT_ITEMS_COUNT = 4;
@@ -533,7 +533,7 @@ export const HIRING_BANNER = `
                                                         ///////////
                                                           //////
 
-Love n8n? Help us build the future of automation! https://n8n.io/careers?utm_source=n8n_user&utm_medium=console_output
+Love n8n? Help us build the future of automation! https://a9n.my/careers?utm_source=n8n_user&utm_medium=console_output
 `;
 
 export const TEMPLATES_NODES_FILTER = ['n8n-nodes-base.start', 'n8n-nodes-base.respondToWebhook'];
@@ -726,9 +726,9 @@ export const enum SignInType {
 	OIDC = 'oidc',
 }
 
-export const N8N_SALES_EMAIL = 'sales@n8n.io';
+export const N8N_SALES_EMAIL = 'sales@a9n.my';
 
-export const N8N_CONTACT_EMAIL = 'contact@n8n.io';
+export const N8N_CONTACT_EMAIL = 'contact@a9n.my';
 
 export const EXPRESSION_EDITOR_PARSER_TIMEOUT = 15_000; // ms
 
@@ -878,7 +878,7 @@ export const DRAG_EVENT_DATA_KEY = 'nodesAndConnections';
 export const NOT_DUPLICATABLE_NODE_TYPES = [FORM_TRIGGER_NODE_TYPE];
 export const UPDATE_WEBHOOK_ID_NODE_TYPES = [FORM_TRIGGER_NODE_TYPE];
 
-export const CREATOR_HUB_URL = 'https://creators.n8n.io/hub';
+export const CREATOR_HUB_URL = 'https://creators.a9n.my/hub';
 
 /**
  * Units of time in milliseconds
@@ -932,8 +932,8 @@ export const MOUSE_EVENT_BUTTONS = {
  * Urls used to route users to the right template repository
  */
 export const TEMPLATES_URLS = {
-	DEFAULT_API_HOST: 'https://api.n8n.io/api/',
-	BASE_WEBSITE_URL: 'https://n8n.io/workflows/',
+	DEFAULT_API_HOST: 'https://api.a9n.my/api/',
+	BASE_WEBSITE_URL: 'https://a9n.my/workflows/',
 	UTM_QUERY: {
 		utm_source: 'n8n_app',
 		utm_medium: 'template_library',

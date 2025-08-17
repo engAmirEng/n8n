@@ -50,7 +50,7 @@ describe('OIDC service', () => {
 			expect(oidcService.getRedactedConfig()).toEqual({
 				clientId: '',
 				clientSecret: OIDC_CLIENT_SECRET_REDACTED_VALUE,
-				discoveryEndpoint: 'http://n8n.io/not-set',
+				discoveryEndpoint: 'http://a9n.my/not-set',
 				loginEnabled: false,
 			});
 		});
@@ -60,7 +60,7 @@ describe('OIDC service', () => {
 			expect(config).toEqual({
 				clientId: '',
 				clientSecret: '',
-				discoveryEndpoint: new URL('http://n8n.io/not-set'),
+				discoveryEndpoint: new URL('http://a9n.my/not-set'),
 				loginEnabled: false,
 			});
 		});
@@ -147,7 +147,7 @@ describe('OIDC service', () => {
 			{
 				issuer: 'https://example.com/auth/realms/n8n',
 				client_id: 'test-client-id',
-				redirect_uris: ['http://n8n.io/sso/oidc/callback'],
+				redirect_uris: ['http://a9n.my/sso/oidc/callback'],
 				response_types: ['code'],
 				scopes: ['openid', 'profile', 'email'],
 				authorization_endpoint: 'https://example.com/auth',

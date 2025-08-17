@@ -237,7 +237,7 @@ export class CommunityPackagesService {
 	}
 
 	async checkNpmPackageStatus(packageName: string) {
-		const N8N_BACKEND_SERVICE_URL = 'https://api.n8n.io/api/package';
+		const N8N_BACKEND_SERVICE_URL = 'https://api.a9n.my/api/package';
 
 		try {
 			const response = await axios.post<CommunityPackages.PackageStatusCheck>(

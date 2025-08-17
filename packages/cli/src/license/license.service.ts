@@ -58,7 +58,7 @@ export class LicenseService {
 	}
 
 	async requestEnterpriseTrial(user: User) {
-		await axios.post('https://enterprise.n8n.io/enterprise-trial', {
+		await axios.post('https://enterprise.a9n.my/enterprise-trial', {
 			licenseType: 'enterprise',
 			firstName: user.firstName,
 			lastName: user.lastName,
@@ -84,7 +84,7 @@ export class LicenseService {
 			const {
 				data: { licenseKey, ...rest },
 			} = await axios.post<{ title: string; text: string; licenseKey: string }>(
-				'https://enterprise.n8n.io/community-registered',
+				'https://enterprise.a9n.my/community-registered',
 				{
 					email,
 					instanceId,
