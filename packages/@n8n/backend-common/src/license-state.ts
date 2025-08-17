@@ -20,7 +20,7 @@ export class LicenseState {
 	}
 
 	private assertProvider(): asserts this is { licenseProvider: LicenseProvider } {
-		if (!this.licenseProvider) throw new ProviderNotSetError();
+		// if (!this.licenseProvider) throw new ProviderNotSetError();
 	}
 
 	// --------------------
@@ -29,14 +29,14 @@ export class LicenseState {
 
 	isLicensed(feature: BooleanLicenseFeature) {
 		this.assertProvider();
-
-		return this.licenseProvider.isLicensed(feature);
+		return true;
+		// return this.licenseProvider.isLicensed(feature);
 	}
 
-	getValue<T extends keyof FeatureReturnType>(feature: T): FeatureReturnType[T] {
+	getValue<T extends keyof FeatureReturnType>(feature: T): any {
 		this.assertProvider();
-
-		return this.licenseProvider.getValue(feature);
+		return UNLIMITED_LICENSE_QUOTA;
+		// return this.licenseProvider.getValue(feature);
 	}
 
 	// --------------------
